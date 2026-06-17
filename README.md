@@ -74,6 +74,6 @@ NLP-based resume-to-role matching system.
 
 ## 🌐 Live Portfolio
 
-Add your deployed link here:
+Deployed link here:
 
 https://rudrapratapsingh.vercel.app/
